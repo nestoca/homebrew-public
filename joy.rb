@@ -5,21 +5,21 @@
 class Joy < Formula
   desc "A CLI for happily managing and deploying applications"
   homepage "https://github.com/nestoca/joy"
-  version "0.111.0"
+  version "0.112.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/nestoca/joy/releases/download/v0.111.0/joy_0.111.0_darwin_amd64.tar.gz"
-      sha256 "e2d06c01d687fd93d8af2b046c3280c0af6289fedc27a863cfbdfed0940713c5"
+      url "https://github.com/nestoca/joy/releases/download/v0.112.0/joy_0.112.0_darwin_amd64.tar.gz"
+      sha256 "f72950be34fe08d45aaf15dcbcd7c92867fc22614be7eee265cc72ce8cdd175f"
 
       define_method(:install) do
         bin.install "joy"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/nestoca/joy/releases/download/v0.111.0/joy_0.111.0_darwin_arm64.tar.gz"
-      sha256 "abfba1c2cdd14da3e0164dc17b90633a89617ee60bc85ed10658fe70de62b092"
+      url "https://github.com/nestoca/joy/releases/download/v0.112.0/joy_0.112.0_darwin_arm64.tar.gz"
+      sha256 "05616a1c54f35ff3cc8c6ea44b16728ef0d1c9781f1a72a266734998721bee03"
 
       define_method(:install) do
         bin.install "joy"
@@ -29,15 +29,15 @@ class Joy < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nestoca/joy/releases/download/v0.111.0/joy_0.111.0_linux_amd64.tar.gz"
-      sha256 "4ba47b522e6d40adb1478541c45c7499dff295ac2d6d093cd76fcd06de9ddfe5"
+      url "https://github.com/nestoca/joy/releases/download/v0.112.0/joy_0.112.0_linux_amd64.tar.gz"
+      sha256 "38984246af960cf765a04ba5af71032e14924e39dc55de45e48dfdacab9c75ef"
       define_method(:install) do
         bin.install "joy"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nestoca/joy/releases/download/v0.111.0/joy_0.111.0_linux_arm64.tar.gz"
-      sha256 "8f694fd3c8b4fa4a8dba792c9446f709e5de7a1c5914dab2d76fe99ca05e2333"
+      url "https://github.com/nestoca/joy/releases/download/v0.112.0/joy_0.112.0_linux_arm64.tar.gz"
+      sha256 "2f4e1ab976c31856edaa19499f1b0b7fa7805f7cc90c6e1ee3c4e6ebffee7a60"
       define_method(:install) do
         bin.install "joy"
       end
